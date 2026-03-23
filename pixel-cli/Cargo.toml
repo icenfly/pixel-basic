@@ -1,0 +1,24 @@
+[package]
+name = "pixel-cli"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "pixel"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+pixel-ops = { path = "../pixel-ops" }
+pixel-project = { path = "../pixel-project" }
+pixel-render = { path = "../pixel-render" }
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+assert_cmd = "2.1.1"
+image.workspace = true
+tempfile = "3.23.0"

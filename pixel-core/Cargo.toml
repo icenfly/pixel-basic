@@ -1,0 +1,13 @@
+[package]
+name = "pixel-core"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+authors.workspace = true
+
+[dependencies]
+image.workspace = true
+pixel-ops = { path = "../pixel-ops" }
+serde.workspace = true
+thiserror.workspace = true
+
